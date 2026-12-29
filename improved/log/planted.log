@@ -1,0 +1,8 @@
+Planted errors (each must turn at least one test red):
+CAUGHT  hotspot from papers only (wrong aggregation): red tests ['t_hotspots']
+CAUGHT  zones by the state code (wrong merge key): red tests ['t_hotspots', 't_counts', 't_panel', 't_recovery', 't_lp_vs_irls (MissingDataError)']
+CAUGHT  ads with a missing county dropped (wrong filter): red tests ['t_counts']
+CAUGHT  a hotspot is its own closest hotspot (wrong distance): red tests ['t_closest_hotspot']
+CAUGHT  AI share over AI plus IT ads (wrong denominator): red tests ['t_shares', 't_panel']
+
+ALL PASS

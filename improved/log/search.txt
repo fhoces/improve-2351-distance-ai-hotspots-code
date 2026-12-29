@@ -1,0 +1,7 @@
+Search for materials published since the score (Tue Dec 29 03:04:50 PST 2026):
+1. gh search repos "distance innovation adoption artificial intelligence": 0 results.
+2. gh search repos "AI hotspot commuting zone": 0 results.
+3. gh search code "qreg2 geodist hotspot": 0 results.
+4. tools/datacite_search.py 2351: 0 candidates (log/datacite.tsv).
+5. Web search (title, authors, replication, journal 2025): the NBER, IZA, CEP and LSE versions, the BU TPRI page, the 2023 AEA conference page, the 2021 conference draft. No package, no journal version.
+Not repeated: NBER people pages, OSF, Dataverse (refused at scoring), SSRN (never).

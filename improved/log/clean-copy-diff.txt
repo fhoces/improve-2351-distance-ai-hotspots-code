@@ -1,0 +1,1 @@
+Tue Dec 29 03:12:49 PST 2026: clean copy in mktemp -d; made-up files regenerated identical (diff -rq); table2_A6.txt, checks.txt (driver part), choices.tsv, panel.csv identical (cmp); tests ALL PASS

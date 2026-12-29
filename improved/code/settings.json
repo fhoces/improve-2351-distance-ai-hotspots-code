@@ -1,0 +1,114 @@
+{
+ "_note": "Every open choice of the build, with its place in the paper. Changing a value changes the estimate; nothing here is a printed result.",
+ "years": {
+  "value": [
+   2007,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "where": "section 1.2: Feb-Dec 2007, 2010-2018, Jan-Jul 2019"
+ },
+ "diff_pairs": {
+  "value": [
+   [
+    2007,
+    2014
+   ],
+   [
+    2010,
+    2017
+   ],
+   [
+    2011,
+    2018
+   ],
+   [
+    2012,
+    2019
+   ]
+  ],
+  "where": "section 2.1: seven-year differences"
+ },
+ "excluded_states": {
+  "value": [
+   2,
+   15
+  ],
+  "where": "section 1: Alaska and Hawaii excluded (722 of 741 zones)"
+ },
+ "fips_recode": {
+  "value": {
+   "12086": 12025,
+   "8014": 8013
+  },
+  "where": "not in the paper; county codes changed after the 1990 zones (crosswalk of Autor and Dorn)"
+ },
+ "population_column": {
+  "value": "ESTIMATESBASE2000",
+  "where": "section 2.1: population in the 2000 census; file not named"
+ },
+ "missing_county_seed": {
+  "value": 20241001,
+  "where": "Data Appendix A.2: random assignment within state; no seed given"
+ },
+ "missing_county_2007_top_n": {
+  "value": 3,
+  "where": "Data Appendix A.2: for 2007 one of three counties with most ads"
+ },
+ "it_family": {
+  "value": "Information Technology",
+  "where": "Data Appendix A.2: Skill Cluster Family coded Information Technology"
+ },
+ "it_excluded_cluster": {
+  "value": "Microsoft Office and Productivity Tools",
+  "where": "Data Appendix A.2: other than Microsoft Office; exact cluster name not given"
+ },
+ "join_vowpal_wabbit": {
+  "value": false,
+  "where": "Appendix Table 1 prints 'Vowpal, Wabbit'; read as printed"
+ },
+ "hotspot_threshold": {
+  "value": 1000,
+  "where": "Table 2 panel A: at least 1000 publications (papers plus patents) through 2006"
+ },
+ "hotspot_last_year": {
+  "value": 2006,
+  "where": "section 1.1: cumulative through 2006"
+ },
+ "populous_n": {
+  "value": "n_hotspots",
+  "where": "section 1.3: h most populous zones, h = number of hotspots (Table 1 notes: 31)"
+ },
+ "exclude_self_closest": {
+  "value": true,
+  "where": "section 1.3 for hotspots; Table 1 panel E minimum 8.7 km for populous zones"
+ },
+ "patent_lag": {
+  "value": 2,
+  "where": "equation 1 and footnote 22: change in patents lagged two years"
+ },
+ "include_log_pop_closest": {
+  "value": true,
+  "where": "Table 2 row labels, columns 5 and 6 (not in equation 1)"
+ },
+ "vce_kernel": {
+  "value": "epa",
+  "where": "qreg2 (Parente and Santos Silva 2016); default not checked"
+ },
+ "vce_bandwidth": {
+  "value": "hsheather",
+  "where": "qreg2; default not checked"
+ },
+ "quantile": {
+  "value": 0.5,
+  "where": "section 2.1: median regression"
+ }
+}

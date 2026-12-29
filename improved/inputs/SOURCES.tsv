@@ -1,0 +1,6 @@
+file	address	date	sha256	use
+public/cw_cty_czone.dta	https://www.ddorn.net/data/cw_cty_czone.zip (Autor and Dorn 2013; zip sha256 0843c69c6598ec01311d131e08996a9805e17e2cc7cedbd2d72d617193ed6b9a)	2026-12-29	a7f2992f500125964a6d786a415cb19559d490197dc0cbe77769d7fbd55f9b67	county to commuting zone crosswalk, read by the code
+public/co-est00int-tot.csv	https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/county/co-est00int-tot.csv	2026-12-29	273e56203b61c2ccfb05a54c9b2b025b0521e3764b175469ca22bcad4b6ae8f6	county population, column ESTIMATESBASE2000, read by the code
+paper/paper.txt	text of NBER Working Paper 33022 (the census project's saved copy of https://www.nber.org/papers/w33022); never in a public repository	2026-12-03	729465f29970ba287f3b0261c224cfa344564c6c10742197d1f2c9aefa5dabf6	the AI skill list is read from it at run time
+bg/main_<year>.csv, bg/skills_<year>.csv	Lightcast (formerly Burning Glass Technologies), licensed; not obtained	-	-	made-up stand-ins only (test/make_fake.py)
+pubs/ai_publications.csv	the authors' own database from Microsoft Academic Graph (January 2020 release); not public	-	-	made-up stand-ins only

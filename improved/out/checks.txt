@@ -1,0 +1,41 @@
+RUN ON MADE-UP FILES ONLY (test/make_fake.py, seed 7, the generator's own effect -4.0 pp per 1000 km). No real data were used.
+
+Counts from the run (no printed target is compared here; see test/ for tests)
+AI skill names read from the paper: 68 
+2007: ads read / missing county reassigned / dropped (county outside the sample): 41905 / 408 / 0 
+2010: ads read / missing county reassigned / dropped (county outside the sample): 48495 / 495 / 0 
+2011: ads read / missing county reassigned / dropped (county outside the sample): 49988 / 506 / 0 
+2012: ads read / missing county reassigned / dropped (county outside the sample): 51315 / 525 / 0 
+2013: ads read / missing county reassigned / dropped (county outside the sample): 52993 / 515 / 0 
+2014: ads read / missing county reassigned / dropped (county outside the sample): 54016 / 576 / 0 
+2015: ads read / missing county reassigned / dropped (county outside the sample): 55974 / 543 / 0 
+2016: ads read / missing county reassigned / dropped (county outside the sample): 57472 / 607 / 0 
+2017: ads read / missing county reassigned / dropped (county outside the sample): 58707 / 572 / 0 
+2018: ads read / missing county reassigned / dropped (county outside the sample): 60350 / 577 / 0 
+2019: ads read / missing county reassigned / dropped (county outside the sample): 42403 / 373 / 0 
+publication records without a county in the sample (dropped): 1604 
+zones without any located ad (left out): 0 
+hotspots (zones at or above the threshold): 31 
+panel rows used / zones: 2888 / 722 
+
+Tests (python3 test/test_all.py fake):
+/opt/anaconda3/lib/python3.11/site-packages/statsmodels/regression/quantile_regression.py:191: IterationLimitWarning: Maximum number of iterations (5000) reached.
+PASS  t_skill_list: 68 names, the three of the main text present: True
+PASS  t_vincenty: Vincenty example 54972.271 m against 54972.271 m; largest gap to pyproj (Karney) over 200 US pairs 0.0000 m
+PASS  t_hotspots: 31 hotspots found, 31 made; same set: True
+PASS  t_counts: ads counted 573618 against made 573618; zone-years with fewer ads than their known ads: 0
+PASS  t_shares: mean gap between the AI share found and the share the generator drew from: -0.083 pp (must be under 0.25)
+PASS  t_closest_hotspot: smallest distance to the closest hotspot 12.5 km (must be above 0)
+PASS  t_panel: 2888 rows, 722 zones
+PASS  t_recovery: estimate -4.225 (se 0.642) against the generator's own -4.0
+PASS  t_lp_vs_irls: linear program -4.225 against statsmodels IRLS -4.225
+PASS  conversion on printed values: -0.079 / 5 / 0.094 = -16.8% (printed: 17%)
+
+Planted errors (each must turn at least one test red):
+CAUGHT  hotspot from papers only (wrong aggregation): red tests ['t_hotspots']
+CAUGHT  zones by the state code (wrong merge key): red tests ['t_hotspots', 't_counts', 't_panel', 't_recovery', 't_lp_vs_irls (MissingDataError)']
+CAUGHT  ads with a missing county dropped (wrong filter): red tests ['t_counts']
+CAUGHT  a hotspot is its own closest hotspot (wrong distance): red tests ['t_closest_hotspot']
+CAUGHT  AI share over AI plus IT ads (wrong denominator): red tests ['t_shares', 't_panel']
+
+ALL PASS

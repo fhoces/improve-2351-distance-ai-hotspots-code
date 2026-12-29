@@ -1,0 +1,9 @@
+crosswalk (fixed in code)	Autor-Dorn cw_cty_czone, 1990 commuting zones	section 1.1: 741 commuting zones; file not named
+ads without Lat/Lon (fixed in code)	left out of the mean location, kept in the counts	section 1.3: location = mean of all ads' coordinates
+pool for a missing county (fixed in code)	uniform over the state's counties with ads that year (2007: top 3 by ads)	Data Appendix A.2
+ads whose county is outside the sample (fixed in code)	dropped and counted in checks.txt	not stated
+rows with a missing or infinite value (fixed in code)	left out of the regression and counted	not stated (none expected: 2888 rows)
+median regression solver (fixed in code)	exact linear program (HiGHS); columns scaled for the solver, coefficients scaled back	section 2.1 (Stata qreg2)
+own AI papers and patents differenced (fixed in code)	differences of yearly counts (flows)	equation 1; Table 1 panel G minimum -49 rules out cumulative stocks
+average distance and closest zone (fixed in code)	over the 722 sample zones, the zone itself left out	section 1.3; Table 1 panel E (sample of 722 zones); added by the second check
+form of the Epanechnikov kernel (fixed in code)	0.75(1-z^2) on [-1,1] (Stata calls this epan2; its epanechnikov is the same shape on [-sqrt5,sqrt5]); standard error only	not stated; qreg2 default not checked; added by the second check (on made-up files the two forms give about 0.65 and 0.72)

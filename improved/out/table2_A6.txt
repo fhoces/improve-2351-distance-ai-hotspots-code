@@ -1,0 +1,38 @@
+MADE-UP FILES ONLY (test/make_fake.py, seed 7). These numbers say nothing about the paper.
+Table 2 panel A column 6, our code (coefficient on distance to the closest hotspot x 1000)
+coefficient -4.2248
+standard error (clustered by zone) 0.6423
+observations 2888
+zones 722
+pseudo R2 0.029
+rows left out for a missing value 0
+effect of 200 km (coefficient / 5) -0.8450 percentage point
+median seven-year change in the AI share 4.3734
+effect of 200 km as a percent of the median -19.3
+
+all coefficients
+dist_hot	-0.00422482	0.00064228
+any_paper	-0.415757	0.000793169
+papers	0.00372188	0.000615152
+papers_sq	-1.79397e-07	7.24394e-08
+any_patent	0.00108159	0.000670947
+patents	-0.0976934	0.0164485
+hot_pubs	-0.000585567	0.000413603
+hot_pubs_sq	8.82417e-08	5.61419e-08
+log_ads2007	0.0162434	0.0135309
+log_pop2000	0.13146	0.0339995
+it_share2007	0.0112533	0.0212735
+dist_pop	-0.000411471	0.000770685
+pop_pop	0.000105598	0.000147696
+pop_pop_sq	-7.9399e-09	8.09995e-09
+avg_dist	-0.000843352	0.000347311
+min_dist	0.00054873	0.00358901
+log_pop_closest	0.0437812	0.0174849
+d_log_ads	-0.447601	0.000780591
+d_it_share	-0.104885	0.019127
+d_papers	-0.0249139	0.0168277
+d_patents	-0.136412	0.00126646
+year_2017	-0.298278	0.000623791
+year_2018	-0.440389	8.32128e-05
+year_2019	-0.471753	0.000361362
+const	6.50651	0.00121345
