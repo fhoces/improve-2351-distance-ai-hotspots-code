@@ -5,8 +5,8 @@
 | Study | Is Distance from Innovation a Barrier to the Adoption of Artificial Intelligence? |
 | Authors | Jennifer Hunt, Iain M. Cockburn and James Bessen, 2024 |
 | Version used | NBER Working Paper 33022, October 2024, https://www.nber.org/papers/w33022 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper for the main result, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper for the main result, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Opus 5.5 (build), under the census project's improvement protocol |
 | Cost | 6.20 dollars at API list prices: 3.26 for the searches, the code and its checks and 2.94 for the second check and this repository |
